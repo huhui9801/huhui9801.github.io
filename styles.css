@@ -53,8 +53,7 @@ figcaption { margin-top: .45rem; color: var(--muted); font-size: .84rem; }
 .card img { width: 100%; aspect-ratio: 1.8; object-fit: cover; object-position: 50% 40%; }
 .card img.diagram { object-fit: contain; object-position: center; background: #fff; padding: .38rem; }
 .animations { padding-top: 0; }
-.card video, .card img.result-figure { display: block; width: 100%; aspect-ratio: 16 / 10; background: var(--navy); object-fit: contain; }
-.card img.result-figure { background: #fff; }
+.card video { display: block; width: 100%; aspect-ratio: 16 / 10; background: var(--navy); object-fit: contain; }
 .card video.diagnostic-video { aspect-ratio: 1.8; background: #fff; }
 .card-body { padding: 1rem 1.15rem 1.2rem; }
 .card-body p, .director p:not(.eyebrow) { margin-top: .5rem; color: var(--muted); }
