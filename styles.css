@@ -54,6 +54,7 @@ figcaption { margin-top: .45rem; color: var(--muted); font-size: .84rem; }
 .card img.diagram { object-fit: contain; object-position: center; background: #fff; padding: .38rem; }
 .animations { padding-top: 0; }
 .card video { display: block; width: 100%; aspect-ratio: 16 / 10; background: var(--navy); object-fit: contain; }
+.card video.diagnostic-video { aspect-ratio: 1.8; background: #fff; }
 .card-body { padding: 1rem 1.15rem 1.2rem; }
 .card-body p, .director p:not(.eyebrow) { margin-top: .5rem; color: var(--muted); }
 .section-links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 1.2rem; }
@@ -100,7 +101,7 @@ footer address { font-style: normal; }
   .hero-grid { padding-block: 2.35rem; }
   h1 { font-size: clamp(3.05rem, 11vw, 4.35rem); }
   .hero-photo img { aspect-ratio: 1.6; }
-  .card img { aspect-ratio: 2; }
+  .card img, .card video.diagnostic-video { aspect-ratio: 2; }
   .publication-list li { grid-template-columns: 3rem 1fr; gap: .4rem; }
   .director img { max-width: 200px; }
 }
