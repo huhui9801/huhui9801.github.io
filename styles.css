@@ -85,6 +85,7 @@ figcaption { margin-top: .45rem; color: var(--muted); font-size: .84rem; }
 .director h3 { margin-top: .35rem; font-size: 1.6rem; }
 .director .arrow-link { display: inline-block; margin-top: .7rem; }
 .members-grid { align-items: start; margin-top: 2rem; padding-top: 1.35rem; border-top: 1px solid var(--line); }
+.group-photo { width: min(100%, 400px); justify-self: center; }
 .group-photo img { width: 100%; }
 .roster { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 1.5rem; }
 .graduate-list { grid-area: 1 / 2 / span 2; }
