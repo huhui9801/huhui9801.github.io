@@ -47,13 +47,11 @@ figcaption { margin-top: .45rem; color: var(--muted); font-size: .84rem; }
 .hero-photo figcaption { color: #d9e1e8; }
 .laboratory-logos {
   display: grid;
-  container-type: inline-size;
+  width: min(100%, 360px);
+  justify-self: center;
   gap: 1rem;
 }
-.laboratory-logos a {
-  justify-self: center;
-}
-.laboratory-logos img { width: auto; height: min(11rem, 47cqi); object-fit: contain; }
+.laboratory-logos img { width: 100%; }
 .section { padding-block: clamp(1.65rem, 3vw, 2.75rem); }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .85rem 2rem; margin-bottom: 1.65rem; }
 .arrow-link { color: var(--red); }
