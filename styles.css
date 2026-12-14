@@ -51,7 +51,7 @@ figcaption { margin-top: .45rem; color: var(--muted); font-size: .84rem; }
   justify-self: center;
   gap: 1rem;
 }
-.laboratory-logos img { width: 100%; }
+.laboratory-logos img { width: 100%; aspect-ratio: 1812 / 868; }
 .section { padding-block: clamp(1.65rem, 3vw, 2.75rem); }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .85rem 2rem; margin-bottom: 1.65rem; }
 .arrow-link { color: var(--red); }
