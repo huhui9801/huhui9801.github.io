@@ -6,7 +6,7 @@
   <meta name="description" content="The Hu Research Group at Iowa State University studies aircraft icing, experimental aerodynamics, and advanced flow diagnostics.">
   <meta name="theme-color" content="#111c29">
   <title>Hu Research Group | Iowa State University</title>
-  <link rel="stylesheet" href="styles.css?v=11">
+  <link rel="stylesheet" href="styles.css?v=12">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -19,7 +19,7 @@
     </div>
   </header>
   <main id="main">
-    <section id="people" class="section tinted">
+    <section id="people" class="section">
       <div class="wrap">
         <div class="section-heading">
           <h2>People</h2>
@@ -85,67 +85,69 @@
       </p>
     </section>
 
-    <section id="animations" class="section wrap">
-      <div class="section-heading">
-        <h2>Typical research results</h2>
+    <section id="animations" class="section results-band">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>Typical research results</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <video controls autoplay muted loop playsinline poster="assets/propeller-glaze-icing-poster.webp" aria-label="Glaze ice growth on a UAV propeller" aria-describedby="animation-icing">
+              <source src="assets/propeller-glaze-icing.mp4" type="video/mp4">
+              <a href="assets/propeller-glaze-icing.mp4">View the propeller icing video</a>
+            </video>
+            <div class="card-body"><h3>Glaze ice on a UAV propeller</h3><p id="animation-icing">Watch glaze ice build up on a spinning propeller during an icing tunnel experiment.</p></div>
+          </article>
+          <article class="card">
+            <video controls autoplay muted loop playsinline poster="assets/airfoil-water-runback-poster.webp" aria-label="Water film thickness over an airfoil in a 20 meter per second airflow" aria-describedby="animation-runback">
+              <source src="assets/airfoil-water-runback.mp4" type="video/mp4">
+              <a href="assets/airfoil-water-runback.mp4">View the water runback animation</a>
+            </video>
+            <div class="card-body"><h3>Water runback over airfoil surface</h3><p id="animation-runback">At an airspeed of 20 m/s, water moves downstream over a NACA 0012 airfoil. The colors show how the water film thickness changes over time.</p></div>
+          </article>
+          <article class="card">
+            <video controls autoplay muted loop playsinline poster="assets/droplet-impact-poster.webp" aria-label="Three-dimensional measurement of a spreading droplet" aria-describedby="animation-droplet">
+              <source src="assets/droplet-impact.mp4" type="video/mp4">
+              <a href="assets/droplet-impact.mp4">View the droplet impact video</a>
+            </video>
+            <div class="card-body"><h3>Droplet impact and spreading</h3><p id="animation-droplet">A reconstruction from digital image projection shows how the droplet shape changes after impact.</p></div>
+          </article>
+          <article class="card" id="aeroengine-glaze-icing">
+            <video controls autoplay muted loop playsinline poster="assets/aeroengine-glaze-icing-poster.webp" aria-label="Glaze ice accretion on a model aeroengine fan" aria-describedby="animation-engine-glaze">
+              <source src="assets/aeroengine-glaze-icing.mp4" type="video/mp4">
+              <a href="assets/aeroengine-glaze-icing.mp4">View the aeroengine glaze-icing animation</a>
+            </video>
+            <div class="card-body">
+              <h3>aeroengine icing and anti-/de-icing</h3>
+              <p id="animation-engine-glaze">Glaze ice accretion on the rotating fan blades of an aeroengine model. Airspeed 15 m/s, air temperature −5.0 °C, and liquid water content 2.0 g/m³.</p>
+            </div>
+          </article>
+          <article class="card">
+            <video controls autoplay muted loop playsinline poster="assets/wind-turbine-aerodynamics-poster.webp" aria-label="Phase-resolved velocity field downstream of a wind turbine" aria-describedby="animation-turbine-aerodynamics">
+              <source src="assets/wind-turbine-aerodynamics.mp4" type="video/mp4">
+              <a href="assets/wind-turbine-aerodynamics.mp4">View the wind turbine aerodynamics animation</a>
+            </video>
+            <div class="card-body">
+              <h3>wind turbine aerodynamics</h3>
+              <p id="animation-turbine-aerodynamics">Velocity maps at successive rotor angles show how airflow changes in the wake of a wind turbine. Colors indicate flow speed, and arrows show the direction of the flow.</p>
+            </div>
+          </article>
+          <article class="card">
+            <video controls autoplay muted loop playsinline poster="assets/heat-transfer-bubbly-flows.webp" aria-label="Time-resolved velocity field around rising air bubbles" aria-describedby="animation-bubbly-flows">
+              <source src="assets/heat-transfer-bubbly-flows.mp4" type="video/mp4">
+              <a href="assets/heat-transfer-bubbly-flows.mp4">View the bubbly flow animation</a>
+            </video>
+            <div class="card-body">
+              <h3>Heat transfer in bubbly flows</h3>
+              <p id="animation-bubbly-flows">Digital inline holography (DIH) measures liquid motion around rising air bubbles related to <a href="https://doi.org/10.2514/6.2026-0653">bubble-induced heat transfer enhancement</a>.</p>
+            </div>
+          </article>
+        </div>
+        <p class="section-links">
+          <a class="arrow-link" href="https://www.aere.iastate.edu/~huhui/Album.html">ISU flow visualization gallery <span aria-hidden="true">↗</span></a>
+          <a class="arrow-link" href="https://www.aere.iastate.edu/icing/Gallery_icing.html">ISU icing gallery <span aria-hidden="true">↗</span></a>
+        </p>
       </div>
-      <div class="cards">
-        <article class="card">
-          <video controls autoplay muted loop playsinline poster="assets/propeller-glaze-icing-poster.webp" aria-label="Glaze ice growth on a UAV propeller" aria-describedby="animation-icing">
-            <source src="assets/propeller-glaze-icing.mp4" type="video/mp4">
-            <a href="assets/propeller-glaze-icing.mp4">View the propeller icing video</a>
-          </video>
-          <div class="card-body"><h3>Glaze ice on a UAV propeller</h3><p id="animation-icing">Watch glaze ice build up on a spinning propeller during an icing tunnel experiment.</p></div>
-        </article>
-        <article class="card">
-          <video controls autoplay muted loop playsinline poster="assets/airfoil-water-runback-poster.webp" aria-label="Water film thickness over an airfoil in a 20 meter per second airflow" aria-describedby="animation-runback">
-            <source src="assets/airfoil-water-runback.mp4" type="video/mp4">
-            <a href="assets/airfoil-water-runback.mp4">View the water runback animation</a>
-          </video>
-          <div class="card-body"><h3>Water runback over airfoil surface</h3><p id="animation-runback">At an airspeed of 20 m/s, water moves downstream over a NACA 0012 airfoil. The colors show how the water film thickness changes over time.</p></div>
-        </article>
-        <article class="card">
-          <video controls autoplay muted loop playsinline poster="assets/droplet-impact-poster.webp" aria-label="Three-dimensional measurement of a spreading droplet" aria-describedby="animation-droplet">
-            <source src="assets/droplet-impact.mp4" type="video/mp4">
-            <a href="assets/droplet-impact.mp4">View the droplet impact video</a>
-          </video>
-          <div class="card-body"><h3>Droplet impact and spreading</h3><p id="animation-droplet">A reconstruction from digital image projection shows how the droplet shape changes after impact.</p></div>
-        </article>
-        <article class="card" id="aeroengine-glaze-icing">
-          <video controls autoplay muted loop playsinline poster="assets/aeroengine-glaze-icing-poster.webp" aria-label="Glaze ice accretion on a model aeroengine fan" aria-describedby="animation-engine-glaze">
-            <source src="assets/aeroengine-glaze-icing.mp4" type="video/mp4">
-            <a href="assets/aeroengine-glaze-icing.mp4">View the aeroengine glaze-icing animation</a>
-          </video>
-          <div class="card-body">
-            <h3>aeroengine icing and anti-/de-icing</h3>
-            <p id="animation-engine-glaze">Glaze ice accretion on the rotating fan blades of an aeroengine model. Airspeed 15 m/s, air temperature −5.0 °C, and liquid water content 2.0 g/m³.</p>
-          </div>
-        </article>
-        <article class="card">
-          <video controls autoplay muted loop playsinline poster="assets/wind-turbine-aerodynamics-poster.webp" aria-label="Phase-resolved velocity field downstream of a wind turbine" aria-describedby="animation-turbine-aerodynamics">
-            <source src="assets/wind-turbine-aerodynamics.mp4" type="video/mp4">
-            <a href="assets/wind-turbine-aerodynamics.mp4">View the wind turbine aerodynamics animation</a>
-          </video>
-          <div class="card-body">
-            <h3>wind turbine aerodynamics</h3>
-            <p id="animation-turbine-aerodynamics">Velocity maps at successive rotor angles show how airflow changes in the wake of a wind turbine. Colors indicate flow speed, and arrows show the direction of the flow.</p>
-          </div>
-        </article>
-        <article class="card">
-          <video controls autoplay muted loop playsinline poster="assets/heat-transfer-bubbly-flows.webp" aria-label="Time-resolved velocity field around rising air bubbles" aria-describedby="animation-bubbly-flows">
-            <source src="assets/heat-transfer-bubbly-flows.mp4" type="video/mp4">
-            <a href="assets/heat-transfer-bubbly-flows.mp4">View the bubbly flow animation</a>
-          </video>
-          <div class="card-body">
-            <h3>Heat transfer in bubbly flows</h3>
-            <p id="animation-bubbly-flows">Digital inline holography (DIH) measures liquid motion around rising air bubbles related to <a href="https://doi.org/10.2514/6.2026-0653">bubble-induced heat transfer enhancement</a>.</p>
-          </div>
-        </article>
-      </div>
-      <p class="section-links">
-        <a class="arrow-link" href="https://www.aere.iastate.edu/~huhui/Album.html">ISU flow visualization gallery <span aria-hidden="true">↗</span></a>
-        <a class="arrow-link" href="https://www.aere.iastate.edu/icing/Gallery_icing.html">ISU icing gallery <span aria-hidden="true">↗</span></a>
-      </p>
     </section>
 
     <section class="hero" aria-labelledby="hero-title">
@@ -166,7 +168,7 @@
       </div>
     </section>
 
-    <section id="facilities" class="section tinted">
+    <section id="facilities" class="section">
       <div class="wrap split">
         <div>
           <h2>Icing Research Tunnel</h2>
@@ -199,13 +201,15 @@
       </ul>
     </section>
 
-    <section id="news" class="section wrap">
-      <div class="section-heading"><h2>Lab news</h2><a class="arrow-link" href="https://www.aere.iastate.edu/~huhui/news.html">News archive <span aria-hidden="true">↗</span></a></div>
-      <ul class="publication-list">
-        <li><span class="year">2024</span><div><h3><a href="https://news.engineering.iastate.edu/2024/09/25/hui-hu-named-anson-marston-distinguished-professor-in-engineering/">Hui Hu named Anson Marston Distinguished Professor in Engineering</a></h3><p>Iowa State University College of Engineering</p></div></li>
-        <li><span class="year">2024</span><div><h3><a href="https://news.engineering.iastate.edu/2024/08/06/aerospace-engineering-group-takes-first-place-in-national-student-paper-competition/">Lab team wins an AIAA student paper award for research on rainfall and wind turbine blades</a></h3><p>Iowa State University College of Engineering</p></div></li>
-        <li><span class="year">2022</span><div><h3><a href="https://research.iastate.edu/2022/11/22/hui-hu-icing-research-study-receives-aiaa-best-paper-honors/">Aero-engine icing study receives AIAA best paper honors</a></h3><p>Iowa State Research</p></div></li>
-      </ul>
+    <section id="news" class="section news-band">
+      <div class="wrap">
+        <div class="section-heading"><h2>Lab news</h2><a class="arrow-link" href="https://www.aere.iastate.edu/~huhui/news.html">News archive <span aria-hidden="true">↗</span></a></div>
+        <ul class="publication-list">
+          <li><span class="year">2024</span><div><h3><a href="https://news.engineering.iastate.edu/2024/09/25/hui-hu-named-anson-marston-distinguished-professor-in-engineering/">Hui Hu named Anson Marston Distinguished Professor in Engineering</a></h3><p>Iowa State University College of Engineering</p></div></li>
+          <li><span class="year">2024</span><div><h3><a href="https://news.engineering.iastate.edu/2024/08/06/aerospace-engineering-group-takes-first-place-in-national-student-paper-competition/">Lab team wins an AIAA student paper award for research on rainfall and wind turbine blades</a></h3><p>Iowa State University College of Engineering</p></div></li>
+          <li><span class="year">2022</span><div><h3><a href="https://research.iastate.edu/2022/11/22/hui-hu-icing-research-study-receives-aiaa-best-paper-honors/">Aero-engine icing study receives AIAA best paper honors</a></h3><p>Iowa State Research</p></div></li>
+        </ul>
+      </div>
     </section>
   </main>
 
